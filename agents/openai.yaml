@@ -1,0 +1,6 @@
+interface:
+  display_name: "$po Prompt Optimizer"
+  short_description: "Подготовка и точечная правка промптов для ИИ"
+  default_prompt: "Используй $po, чтобы превратить мой черновик в три самостоятельных промпта и рекомендовать один из них."
+policy:
+  allow_implicit_invocation: true
